@@ -1,6 +1,6 @@
 # Syntax coloring
 
-JSON Editor suuport syntax coloring : 
+JSON Editor supports syntax coloring : 
 
 ![JSON Editor - Syntax Coloring](images/JSONEditorSyntaxColoring.png)
 
