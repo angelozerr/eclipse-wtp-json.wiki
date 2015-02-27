@@ -12,7 +12,16 @@ It can be customized with preferences with `Window / Preferences` and `JSON / JS
 
 # Dark theme
 
-TODO : improve https://github.com/angelozerr/eclipse-wtp-json/blob/master/core/org.eclipse.wst.json.ui/css/dark/preferencestyle.css
+If you select `Dark Theme` : 
+
+![Preferences - Dark Theme Selection](images/PreferencesSyntaxColoringDarkThemeSelection.png)
+
+By default the JSON Editor will adapt it to this theme : 
+
+![Preferences - Dark Theme](images/PreferencesSyntaxColoringDark.png) 
+
+This feature uses the following CSS [css/dark/preferencestyle.css](
+https://github.com/angelozerr/eclipse-wtp-json/blob/master/core/org.eclipse.wst.json.ui/css/dark/preferencestyle.css)
 
 
 
