@@ -1,5 +1,5 @@
 ## WTP - JSON
-- [InstallationUpdateSite](Installation) 
+- [Installation Update Site](InstallationUpdateSite) 
 - **Editor**
  - [Syntax Coloring](SyntaxColoring)
  - [Text Folding](TextFolding)
