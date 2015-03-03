@@ -14,6 +14,12 @@ when you select a JSON node, the outline is expanded if needed and select the no
 
 ![JSON Outline Link with Editor](images/JSONOutlineLinkWithEditorSelection.png)
 
+## Double click
+
+If you double click on a tree node of the Outline, it selects the well JSON node in the JSON Editor :
+
+![JSON Outline Double click](images/JSONOutlineDoubleClick.png)
+
 ## Sort
 
 You can sort the Outline by JSON keys : 
