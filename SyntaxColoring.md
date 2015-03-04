@@ -23,5 +23,14 @@ By default the JSON Editor will adapt it to this theme :
 This feature uses the following CSS [css/dark/preferencestyle.css](
 https://github.com/angelozerr/eclipse-wtp-json/blob/master/core/org.eclipse.wst.json.ui/css/dark/preferencestyle.css)
 
+# JSON comment
 
+JSON comments doesn't exists, but the JSON Editor support comments by using : 
+
+ * `/*` and `*/`
+ * or `//` 
+
+Here a sample with JSHint : 
+
+![Syntax Coloring Comment](images/JSONEditorSyntaxColoringComment.png)
 
