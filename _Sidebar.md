@@ -3,4 +3,5 @@
 - **Editor**
  - [Syntax Coloring](SyntaxColoring)
  - [Text Folding](TextFolding)
+ - [Text Hover](TextHover)
  - [Outline](Outline)
