@@ -75,6 +75,8 @@ The JSONSchemaDocument load a JSON Schema stream with minimal-json (0.9.3):
  
 To load JSON stream, I have copied/pasted minimal-json sources (0.9.3) to https://github.com/angelozerr/eclipse-wtp-json/tree/master/core/org.eclipse.json/src/org/eclipse/json/provisonnal/com/eclipsesource/json because I need to add location for each JsonValue which will be used by JSONSchemaDocument when errors occurs.
 
+Once Streaming API will be available (see  https://github.com/ralfstx/minimal-json/issues/17#issuecomment-119548897) we will able to use minimal-json bundle.
+
 My idea is that minimal-json provides a JSON Schema (see https://github.com/ralfstx/minimal-json/issues/45). When streaming API will be implemented (https://github.com/ralfstx/minimal-json/issues/17) we could implement it with a custom JsonValue which contains location.
 
 In other words, we cannot use minimal-json bundles for the moment.   
